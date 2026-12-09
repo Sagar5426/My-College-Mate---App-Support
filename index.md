@@ -1,0 +1,209 @@
+---
+layout: support
+---
+
+<header class="masthead">
+  <a class="brand" href="#top"><img src="assets/images/mycollegemate-logo.png" alt="" width="40" height="40"> MyCollegeMate</a>
+  <nav class="section-links">
+    <a href="#-key-features" data-i18n="features.title">Key Features</a>
+    <a href="#-privacy-policy" data-i18n="privacy.title">Privacy Policy</a>
+    <a href="#-support--contact" data-i18n="support.title">Support &amp; Contact</a>
+  </nav>
+  <div id="language-switcher">
+    <label for="language-select" data-i18n="language.label">
+        Language
+    </label>
+
+    <select id="language-select" dir="ltr" aria-label="Select language" data-i18n-aria-label="language.select">
+        <option value="en">English</option>
+        <option value="ja">日本語 / Japanese</option>
+        <option value="ko">한국어 / Korean</option>
+        <option value="pt-BR">Português (Brasil) / Portuguese (Brazil)</option>
+        <option value="ar">العربية / Arabic</option>
+        <option value="id">Bahasa Indonesia / Indonesian</option>
+        <option value="es">Español / Spanish</option>
+        <option value="tr">Türkçe / Turkish</option>
+        <option value="vi">Tiếng Việt / Vietnamese</option>
+        <option value="de">Deutsch / German</option>
+        <option value="fr">Français / French</option>
+        <option value="ru">Русский / Russian</option>
+        <option value="pl">Polski / Polish</option>
+    </select>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <h1 class="hero-title" data-i18n="hero.title">MyCollegeMate</h1>
+
+  <div class="badge-container">
+    <span data-i18n="badge.platform.alt">iOS 26.0+</span>
+    <span data-i18n="badge.swift.alt">SwiftUI</span>
+    <span data-i18n="badge.icloud.alt">iCloud Sync</span>
+    <span data-i18n="badge.privacy.alt">Privacy First</span>
+  </div>
+
+  <p class="hero-subtitle" data-i18n="hero.subtitle">The ultimate personal academic companion for iOS</p>
+  <p class="hero-desc" data-i18n="hero.description">Track attendance, scan timetables with AI, and organize course notes seamlessly.</p>
+
+  <a href="https://apps.apple.com/in/app/mycollegemate-attendance/id6754844571">
+    <span data-i18n="badge.store.alt">Download on the App Store</span> <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+<section class="section overview">
+<h2 id="-overview" data-i18n="overview.title">Overview</h2>
+
+<p data-i18n="overview.description"><strong data-i18n-part="app">MyCollegeMate</strong> is designed to streamline academic management for college students. By combining AI-powered timetable extraction, real-time Lock Screen &amp; Dynamic Island widgets, and intelligent attendance metrics, MyCollegeMate ensures you never miss a lecture or fall behind on requirements.</p>
+
+<blockquote>
+  <p data-i18n="overview.security"><strong data-i18n-part="label">Note on Data Security:</strong> All core student data (subjects, schedules, and attendance logs) remains 100% private to your local device and your personal iCloud storage.</p>
+</blockquote>
+
+</section>
+
+<section class="section features">
+<h2 id="-key-features" data-i18n="features.title">Key Features</h2>
+
+<div class="feature-grid">
+  <div class="feature-card">
+    <div class="feature-icon">🤖</div>
+    <h3 class="feature-title" data-i18n="features.scanner.title">AI Timetable Scanner</h3>
+    <p class="feature-desc" data-i18n="features.scanner.description">Snap a picture of your physical or digital schedule. Powered by Google's Gemini API, the app securely extracts course names, times, and venues in seconds.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">🏝️</div>
+    <h3 class="feature-title" data-i18n="features.activities.title">Live Activities</h3>
+    <p class="feature-desc" data-i18n="features.activities.description">View your ongoing and upcoming classes at a glance directly from your Lock Screen or Dynamic Island without even opening the app.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">📊</div>
+    <h3 class="feature-title" data-i18n="features.attendance.title">Smart Attendance</h3>
+    <p class="feature-desc" data-i18n="features.attendance.description">Monitor subject-wise percentages and automatically calculate how many classes you can safely skip or need to attend to hit your target goals.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">📅</div>
+    <h3 class="feature-title" data-i18n="features.logs.title">Interactive Daily Logs</h3>
+    <p class="feature-desc" data-i18n="features.logs.description">Navigate an intuitive daily schedule to mark classes as attended, missed, or cancelled with a single tap.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">🗂️</div>
+    <h3 class="feature-title" data-i18n="features.documents.title">Document Hub</h3>
+    <p class="feature-desc" data-i18n="features.documents.description">Store, organize, and view PDFs and lecture notes grouped by subject. Import directly via the iOS Share Sheet.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">☁️</div>
+    <h3 class="feature-title" data-i18n="features.sync.title">iCloud Sync</h3>
+    <p class="feature-desc" data-i18n="features.sync.description">Seamless end-to-end synchronization across all your Apple devices via iCloud, alongside smart scheduled class notifications.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">👑</div>
+    <h3 class="feature-title" data-i18n="features.pro.title">MyCollegeMate Pro</h3>
+    <p class="feature-desc" data-i18n="features.pro.description">Upgrade via flexible subscriptions or one-time purchases to unlock a completely ad-free experience and premium features.</p>
+  </div>
+</div>
+
+</section>
+
+<section class="section tech">
+<h2 id="️-tech-stack--architecture" data-i18n="tech.title">Tech Stack &amp; Architecture</h2>
+
+<ul>
+  <li data-i18n="tech.ui"><strong data-i18n-part="label">Language &amp; UI:</strong> Swift, SwiftUI, SwiftData</li>
+  <li data-i18n="tech.widgets"><strong data-i18n-part="label">Widget Integration:</strong> WidgetKit, ActivityKit (Live Activities &amp; Dynamic Island)</li>
+  <li data-i18n="tech.ai"><strong data-i18n-part="label">AI Processing:</strong> Google Gemini API (Ephemeral vision-to-text parsing)</li>
+  <li data-i18n="tech.sync"><strong data-i18n-part="label">Data Syncing:</strong> Apple CloudKit / iCloud Container</li>
+  <li data-i18n="tech.monetization"><strong data-i18n-part="label">Monetization &amp; Ads:</strong> Apple StoreKit (In-App Purchases &amp; Subscriptions), Google Mobile Ads SDK (AdMob)</li>
+  <li data-i18n="tech.analytics"><strong data-i18n-part="label">Analytics:</strong> Firebase Analytics &amp; Crashlytics (Anonymous telemetry)</li>
+</ul>
+
+</section>
+
+<section class="section privacy">
+<h2 id="-privacy-policy" data-i18n="privacy.title">Privacy Policy</h2>
+
+<p data-i18n="privacy.intro">Your privacy is paramount. <strong data-i18n-part="app">MyCollegeMate</strong> is built strictly on privacy-by-design principles:</p>
+
+<h3 id="personal-app-data" data-i18n="privacy.data.title">Personal App Data</h3>
+
+<p data-i18n="privacy.data.description">All core data—including subject lists, timetable schedules, notes, and attendance histories—is stored exclusively on your local device. If iCloud is enabled, data is synchronized via your private Apple iCloud container. <strong data-i18n-part="emphasis">We do not collect, host, or have access to your personal academic records.</strong></p>
+
+<h3 id="in-app-purchases--subscriptions" data-i18n="privacy.purchases.title">In-App Purchases &amp; Subscriptions</h3>
+
+<p data-i18n="privacy.purchases.intro">All transactions, subscriptions, and payment processing are managed exclusively by Apple via StoreKit and your Apple ID account:</p>
+
+<ul>
+  <li data-i18n="privacy.purchases.billing">We <strong data-i18n-part="emphasis">do not</strong> collect, store, or process your credit card, payment details, or billing information.</li>
+  <li data-i18n="privacy.purchases.receipts">Apple provides us with anonymized purchase receipts and entitlement status solely to grant access to premium Pro features and suppress advertisements.</li>
+</ul>
+
+<h3 id="advertising-google-ads--admob" data-i18n="privacy.ads.title">Advertising (Google Ads / AdMob)</h3>
+
+<p data-i18n="privacy.ads.intro">To keep core app features accessible, <strong data-i18n-part="app">MyCollegeMate</strong> displays advertisements served by <strong data-i18n-part="provider">Google AdMob / Google Mobile Ads</strong>:</p>
+
+<ul>
+  <li data-i18n="privacy.ads.data">Google AdMob may collect and process pseudonymous identifiers (such as Advertising Identifier / IDFA where permitted, or Identifier for Vendors / IDFV), device information, IP address, and app interaction data to display advertisements and evaluate ad performance.</li>
+  <li data-i18n="privacy.ads.tracking">We adhere strictly to Apple’s <strong data-i18n-part="framework">App Tracking Transparency (ATT)</strong> framework. You can grant or decline tracking permission at any time via your iOS device settings (<code data-i18n-part="settings">Settings &gt; Privacy &amp; Security &gt; Tracking</code>).</li>
+  <li data-i18n="privacy.ads.policy">For detailed information on how Google manages advertising data, visit <a data-i18n-part="link" href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</li>
+</ul>
+
+<h3 id="ai-timetable-scanning" data-i18n="privacy.scanner.title">AI Timetable Scanning</h3>
+
+<p data-i18n="privacy.scanner.intro">When utilizing the automated timetable scanner feature:</p>
+
+<ul>
+  <li data-i18n="privacy.scanner.transfer">Selected image files are transmitted securely over SSL to Google’s Gemini API.</li>
+  <li data-i18n="privacy.scanner.processing">Images are processed <strong data-i18n-part="emphasis">ephemerally</strong> in-memory solely for text identification and schedule structuring.</li>
+  <li data-i18n="privacy.scanner.retention">Images are <strong data-i18n-part="emphasis">never saved, archived, or linked to your identity</strong>.</li>
+</ul>
+
+<h3 id="analytics--diagnostics" data-i18n="privacy.analytics.title">Analytics &amp; Diagnostics</h3>
+
+<p data-i18n="privacy.analytics.intro">To ensure stability and fix crashes:</p>
+
+<ul>
+  <li data-i18n="privacy.analytics.collection">Anonymous metrics are collected via Firebase Analytics and Crashlytics.</li>
+  <li data-i18n="privacy.analytics.details">Information gathered includes device model, iOS version, app performance logs, and stack traces during crashes.</li>
+  <li data-i18n="privacy.analytics.use">This telemetry contains <strong data-i18n-part="emphasis">zero personally identifiable information (PII)</strong> and is strictly used to maintain and improve application performance.</li>
+</ul>
+
+</section>
+
+<section class="section subscriptions">
+<h2 id="-subscriptions--in-app-purchases" data-i18n="subscriptions.title">Subscriptions &amp; In-App Purchases</h2>
+
+<p data-i18n="subscriptions.intro">MyCollegeMate offers optional auto-renewable subscriptions and/or non-consumable in-app purchases to unlock premium functionality:</p>
+
+<ul>
+  <li data-i18n="subscriptions.payment"><strong data-i18n-part="label">Payment:</strong> Payment will be charged to your Apple ID account at confirmation of purchase.</li>
+  <li data-i18n="subscriptions.renewal"><strong data-i18n-part="label">Auto-Renewal:</strong> Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period.</li>
+  <li data-i18n="subscriptions.management"><strong data-i18n-part="label">Managing Subscriptions:</strong> You can view, manage, or cancel your active subscriptions at any time by going to your Account Settings on the App Store after purchase.</li>
+  <li data-i18n="subscriptions.terms"><strong data-i18n-part="label">Terms of Use:</strong> All purchases are subject to Apple’s standard <a data-i18n-part="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>.</li>
+</ul>
+
+</section>
+
+<section class="section support">
+<h2 id="-support--contact" data-i18n="support.title">Support &amp; Contact</h2>
+
+<p data-i18n="support.intro">Have questions, bug reports, or feature requests? Reach out anytime.</p>
+
+<ul>
+  <li data-i18n="support.email">📧 <strong data-i18n-part="label">Email:</strong> <a data-i18n-part="link" href="mailto:sagarjangra880@gmail.com">sagarjangra880@gmail.com</a></li>
+  <li data-i18n="support.response">⏱️ <strong data-i18n-part="label">Response Time:</strong> We aim to respond to all inquiries within 48 hours.</li>
+</ul>
+
+</section>
+</main>
+
+<div class="footer">
+  <p data-i18n="footer.copyright">© 2026 Sagar Jangra. Made with ❤️ in Gurugram.</p>
+</div>
+
+<script src="assets/js/language.js" defer></script>
