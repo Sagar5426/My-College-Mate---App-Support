@@ -10,10 +10,17 @@ layout: support
     <a href="#-support--contact" data-i18n="support.title">Support &amp; Contact</a>
   </nav>
   <div id="language-switcher">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>
+                </svg>
     <label for="language-select" data-i18n="language.label">
         Language
     </label>
 
+    <span id="language-name" dir="ltr" aria-hidden="true">English</span>
+    <svg class="chevron" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="m2 4 4 4 4-4"/>
+                </svg>
     <select id="language-select" dir="ltr" aria-label="Select language" data-i18n-aria-label="language.select">
         <option value="en">English</option>
         <option value="ja">日本語 / Japanese</option>

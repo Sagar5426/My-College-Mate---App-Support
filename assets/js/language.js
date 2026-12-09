@@ -135,6 +135,7 @@
         }
 
         languageSelect.value = activeLanguage;
+        document.getElementById("language-name").textContent = languageSelect.selectedOptions[0].textContent;
     }
 
     // A manually selected language takes priority over browser language discovery.
