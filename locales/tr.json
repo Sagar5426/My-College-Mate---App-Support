@@ -10,6 +10,7 @@
   "badge.icloud.alt": "iCloud eşzamanlama",
   "badge.privacy.alt": "Önce gizlilik",
   "badge.store.alt": "App Store’dan indirin",
+  "badge.playstore.alt": "Google Play’den edinin",
   "overview.title": "Genel bakış",
   "overview.description": "{app}MyCollegeMate{/app} üniversite öğrencilerinin akademik yaşamını düzenlemesini kolaylaştırır. Yapay zekâ ile ders programı okuma, Kilitli Ekran ve Dynamic Island üzerinde gerçek zamanlı araç takımları ve devam istatistikleri sayesinde derslerinizi ve devam koşullarını takip edebilirsiniz.",
   "overview.security": "{label}Veri güvenliği:{/label} Temel akademik verileriniz (dersler, programlar ve devam kayıtları), bir ders programını diğer kullanıcılarla paylaşmayı açıkça seçmediğiniz sürece yalnızca cihazınızda ve kişisel iCloud saklama alanınızda gizli tutulur.",

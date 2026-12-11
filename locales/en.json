@@ -10,6 +10,7 @@
   "badge.icloud.alt": "iCloud Sync",
   "badge.privacy.alt": "Privacy First",
   "badge.store.alt": "Download on the App Store",
+  "badge.playstore.alt": "Get it on Google Play",
   "overview.title": "Overview",
   "overview.description": "{app}MyCollegeMate{/app} is designed to streamline academic management for college students. By combining AI-powered timetable extraction, real-time Lock Screen & Dynamic Island widgets, and intelligent attendance metrics, MyCollegeMate ensures you never miss a lecture or fall behind on requirements.",
   "overview.security": "{label}Note on Data Security:{/label} All core student data (subjects, schedules, and attendance logs) remains private to your local device and your personal iCloud storage, unless you explicitly choose to share a timetable with other users.",

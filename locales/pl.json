@@ -10,6 +10,7 @@
   "badge.icloud.alt": "Synchronizacja z iCloud",
   "badge.privacy.alt": "Prywatność przede wszystkim",
   "badge.store.alt": "Pobierz z App Store",
+  "badge.playstore.alt": "Pobierz z Google Play",
   "overview.title": "Omówienie",
   "overview.description": "{app}MyCollegeMate{/app} ułatwia studentom organizację nauki. Odczytywanie planu zajęć za pomocą AI, widżety aktualizowane na żywo na ekranie blokady i w Dynamic Island oraz statystyki frekwencji pomagają pamiętać o wykładach i spełniać wymagania dotyczące obecności.",
   "overview.security": "{label}Bezpieczeństwo danych:{/label} Podstawowe dane studenta (przedmioty, plan zajęć i historia obecności) pozostają prywatne na Twoim urządzeniu i w Twoim osobistym miejscu w iCloud, chyba że wyraźnie zdecydujesz się udostępnić plan zajęć innym użytkownikom.",

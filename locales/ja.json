@@ -10,6 +10,7 @@
   "badge.icloud.alt": "iCloud同期",
   "badge.privacy.alt": "プライバシー優先",
   "badge.store.alt": "App Storeからダウンロード",
+  "badge.playstore.alt": "Google Playで手に入れよう",
   "overview.title": "概要",
   "overview.description": "{app}MyCollegeMate{/app}は、大学生の学業管理を効率化するためのアプリです。AIによる時間割の読み取り、ロック画面やDynamic Islandでのリアルタイム表示、出席状況の分析を組み合わせ、授業の見逃しや出席要件の未達を防ぎます。",
   "overview.security": "{label}データの安全性について：{/label}科目、時間割、出席記録などの主要なデータは、ユーザー同士で時間割を共有することを明示的に選択しない限り、お使いの端末と個人用のiCloudストレージにのみ非公開で保存されます。",

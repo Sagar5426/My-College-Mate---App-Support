@@ -50,8 +50,21 @@ a { color: inherit; text-underline-offset: .2em; }
 .badge-container span { border: 1px solid #aabca6; border-radius: 2rem; padding: .15rem .65rem; font-size: .74rem; background: #1b322ae0; }
 .hero-subtitle { margin: 1.1rem 0 .4rem; font: italic 400 clamp(1.35rem, 2.2vw, 2rem)/1.25 var(--serif); max-width: 27ch; color: #ebfac9; }
 .hero-desc { max-width: 47ch; margin: .45rem 0 1.6rem; }
-.hero a { background: var(--lime); color: var(--ink); border-radius: 2rem; padding: .72rem 1.2rem; font-weight: 650; text-decoration: none; }
-.hero a:hover { background: white; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.hero-actions a {
+  display: inline-flex; align-items: center; gap: .55rem;
+  background: var(--lime); color: var(--ink); border-radius: 2rem;
+  padding: .72rem 1.25rem; font-weight: 650; text-decoration: none;
+  border: 1px solid transparent;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.hero-actions a:hover { background: white; }
+.hero-actions a.secondary-cta {
+  background: rgb(255 255 255 / 12%); color: #fff;
+  border-color: rgb(255 255 255 / 38%); backdrop-filter: blur(8px);
+}
+.hero-actions a.secondary-cta:hover { background: white; color: var(--ink); border-color: white; }
+.store-icon { width: 1.15em; height: 1.15em; flex: none; }
 .section { margin: clamp(2.6rem, 6vw, 5rem) auto; overflow-wrap: anywhere; }
 .section h2 { margin: 0 0 1.4rem; font: 500 clamp(2.1rem, 4vw, 3.8rem)/1.08 var(--serif); letter-spacing: -.05em; }
 .section h3 { line-height: 1.25; }

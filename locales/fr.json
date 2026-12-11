@@ -10,6 +10,7 @@
   "badge.icloud.alt": "Synchronisation iCloud",
   "badge.privacy.alt": "Priorité à la confidentialité",
   "badge.store.alt": "Télécharger dans l’App Store",
+  "badge.playstore.alt": "Disponible sur Google Play",
   "overview.title": "Présentation",
   "overview.description": "{app}MyCollegeMate{/app} simplifie l’organisation des études universitaires. La lecture des emplois du temps par IA, les widgets en temps réel sur l’écran verrouillé et dans la Dynamic Island, ainsi que les indicateurs d’assiduité vous aident à suivre vos cours et à respecter les seuils de présence.",
   "overview.security": "{label}Sécurité des données :{/label} Vos données essentielles (matières, emplois du temps et relevés de présence) restent privées sur votre appareil et dans votre espace iCloud personnel, sauf lorsque vous choisissez explicitement de partager un emploi du temps avec d’autres utilisateurs.",

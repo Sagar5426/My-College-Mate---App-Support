@@ -10,6 +10,7 @@
   "badge.icloud.alt": "iCloud-Synchronisierung",
   "badge.privacy.alt": "Datenschutz zuerst",
   "badge.store.alt": "Im App Store laden",
+  "badge.playstore.alt": "Bei Google Play holen",
   "overview.title": "Überblick",
   "overview.description": "{app}MyCollegeMate{/app} erleichtert dir die Organisation deines Studiums. KI-gestützte Stundenplanerkennung, Echtzeit-Widgets auf dem Sperrbildschirm und in der Dynamic Island sowie Anwesenheitsstatistiken helfen dir, keine Vorlesung zu verpassen und die Anwesenheitsvorgaben einzuhalten.",
   "overview.security": "{label}Hinweis zur Datensicherheit:{/label} Deine wichtigsten Studiendaten (Fächer, Stundenpläne und Anwesenheitslisten) bleiben privat auf deinem Gerät und in deinem persönlichen iCloud-Speicher, sofern du dich nicht ausdrücklich dafür entscheidest, einen Stundenplan mit anderen Nutzern zu teilen.",

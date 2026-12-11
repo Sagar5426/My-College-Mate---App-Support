@@ -10,6 +10,7 @@
   "badge.icloud.alt": "iCloud 동기화",
   "badge.privacy.alt": "개인정보 보호 우선",
   "badge.store.alt": "App Store에서 다운로드",
+  "badge.playstore.alt": "Google Play에서 다운로드",
   "overview.title": "개요",
   "overview.description": "{app}MyCollegeMate{/app}는 대학생이 학업 일정을 효율적으로 관리할 수 있도록 설계되었습니다. AI 시간표 인식, 잠금 화면과 Dynamic Island의 실시간 위젯, 출석률 분석으로 수업을 놓치지 않고 출석 요건을 챙길 수 있습니다.",
   "overview.security": "{label}데이터 보안 안내:{/label} 과목, 시간표 및 출석 기록 등 주요 학생 데이터는 다른 사용자와 시간표를 공유하도록 명시적으로 선택하지 않는 한 사용자의 기기와 개인 iCloud 저장 공간에만 비공개로 보관됩니다.",

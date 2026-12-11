@@ -10,6 +10,7 @@
   "badge.icloud.alt": "Sinkronisasi iCloud",
   "badge.privacy.alt": "Privasi diutamakan",
   "badge.store.alt": "Unduh di App Store",
+  "badge.playstore.alt": "Dapatkan di Google Play",
   "overview.title": "Ringkasan",
   "overview.description": "{app}MyCollegeMate{/app} memudahkan mahasiswa mengatur kegiatan akademik. Pemindaian jadwal dengan AI, widget waktu nyata di Layar Terkunci dan Dynamic Island, serta statistik kehadiran membantu Anda mengikuti perkuliahan dan memenuhi persyaratan kehadiran.",
   "overview.security": "{label}Keamanan data:{/label} Data utama mahasiswa (mata kuliah, jadwal, dan catatan kehadiran) tetap privat di perangkat dan penyimpanan iCloud pribadi Anda, kecuali jika Anda secara eksplisit memilih untuk membagikan jadwal kepada pengguna lain.",

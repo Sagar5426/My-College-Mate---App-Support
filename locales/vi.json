@@ -10,6 +10,7 @@
   "badge.icloud.alt": "Đồng bộ iCloud",
   "badge.privacy.alt": "Ưu tiên quyền riêng tư",
   "badge.store.alt": "Tải về trên App Store",
+  "badge.playstore.alt": "Tải trên Google Play",
   "overview.title": "Tổng quan",
   "overview.description": "{app}MyCollegeMate{/app} giúp sinh viên quản lý việc học thuận tiện hơn. Tính năng đọc thời khóa biểu bằng AI, tiện ích theo thời gian thực trên Màn hình khóa và Dynamic Island cùng số liệu chuyên cần giúp bạn nhớ lịch học và đáp ứng yêu cầu về số buổi tham dự.",
   "overview.security": "{label}Bảo mật dữ liệu:{/label} Dữ liệu học tập chính (môn học, lịch học và lịch sử chuyên cần) luôn được lưu riêng tư trên thiết bị và trong dung lượng iCloud cá nhân của bạn, trừ khi bạn chủ động chọn chia sẻ thời khóa biểu với người dùng khác.",

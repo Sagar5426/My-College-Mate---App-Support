@@ -10,6 +10,7 @@
   "badge.icloud.alt": "Sincronização com o iCloud",
   "badge.privacy.alt": "Privacidade em primeiro lugar",
   "badge.store.alt": "Baixar na App Store",
+  "badge.playstore.alt": "Disponível no Google Play",
   "overview.title": "Visão geral",
   "overview.description": "O {app}MyCollegeMate{/app} foi criado para facilitar a organização acadêmica de universitários. Com leitura de horários por IA, widgets em tempo real na Tela Bloqueada e na Dynamic Island e indicadores de frequência, o app ajuda você a acompanhar suas aulas e cumprir os requisitos de presença.",
   "overview.security": "{label}Nota sobre segurança dos dados:{/label} Todos os dados acadêmicos essenciais, como disciplinas, horários e registros de presença, permanecem privados no seu dispositivo e no seu armazenamento pessoal do iCloud, a menos que você opte explicitamente por compartilhar um horário com outros usuários.",
