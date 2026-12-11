@@ -64,7 +64,7 @@ layout: support
 <p data-i18n="overview.description"><strong data-i18n-part="app">MyCollegeMate</strong> is designed to streamline academic management for college students. By combining AI-powered timetable extraction, real-time Lock Screen &amp; Dynamic Island widgets, and intelligent attendance metrics, MyCollegeMate ensures you never miss a lecture or fall behind on requirements.</p>
 
 <blockquote>
-  <p data-i18n="overview.security"><strong data-i18n-part="label">Note on Data Security:</strong> All core student data (subjects, schedules, and attendance logs) remains 100% private to your local device and your personal iCloud storage.</p>
+  <p data-i18n="overview.security"><strong data-i18n-part="label">Note on Data Security:</strong> All core student data (subjects, schedules, and attendance logs) remains private to your local device and your personal iCloud storage, unless you explicitly choose to share a timetable with other users.</p>
 </blockquote>
 
 </section>
@@ -125,7 +125,7 @@ layout: support
   <li data-i18n="tech.ui"><strong data-i18n-part="label">Language &amp; UI:</strong> Swift, SwiftUI, SwiftData</li>
   <li data-i18n="tech.widgets"><strong data-i18n-part="label">Widget Integration:</strong> WidgetKit, ActivityKit (Live Activities &amp; Dynamic Island)</li>
   <li data-i18n="tech.ai"><strong data-i18n-part="label">AI Processing:</strong> Google Gemini API (Ephemeral vision-to-text parsing)</li>
-  <li data-i18n="tech.sync"><strong data-i18n-part="label">Data Syncing:</strong> Apple CloudKit / iCloud Container</li>
+  <li data-i18n="tech.sync"><strong data-i18n-part="label">Data Syncing &amp; Sharing:</strong> Apple CloudKit / iCloud Container (private sync) &amp; Firebase (temporary JSON timetable sharing)</li>
   <li data-i18n="tech.monetization"><strong data-i18n-part="label">Monetization &amp; Ads:</strong> Apple StoreKit (In-App Purchases &amp; Subscriptions), Google Mobile Ads SDK (AdMob)</li>
   <li data-i18n="tech.analytics"><strong data-i18n-part="label">Analytics:</strong> Firebase Analytics &amp; Crashlytics (Anonymous telemetry)</li>
 </ul>
@@ -139,7 +139,18 @@ layout: support
 
 <h3 id="personal-app-data" data-i18n="privacy.data.title">Personal App Data</h3>
 
-<p data-i18n="privacy.data.description">All core data—including subject lists, timetable schedules, notes, and attendance histories—is stored exclusively on your local device. If iCloud is enabled, data is synchronized via your private Apple iCloud container. <strong data-i18n-part="emphasis">We do not collect, host, or have access to your personal academic records.</strong></p>
+<p data-i18n="privacy.data.description">All core data—including subject lists, timetable schedules, notes, and attendance histories—is stored locally on your device. If iCloud is enabled, data is synchronized via your private Apple iCloud container. <strong data-i18n-part="emphasis">We do not collect or access your personal academic records, notes, or attendance histories.</strong> Timetable data is only uploaded externally in JSON format when you explicitly choose to share a timetable with other users.</p>
+
+<h3 id="timetable-sharing" data-i18n="privacy.sharing.title">Timetable Sharing</h3>
+
+<p data-i18n="privacy.sharing.intro">When you choose to share a timetable with other users:</p>
+
+<ul>
+  <li data-i18n="privacy.sharing.format">Your timetable schedule is stored in <strong data-i18n-part="emphasis">JSON format</strong> on <strong data-i18n-part="provider">Google Firebase</strong> solely to enable sharing and importing between users.</li>
+  <li data-i18n="privacy.sharing.scope">The shared JSON data contains only schedule details—such as <strong data-i18n-part="emphasis">subject names, class times, days, and room or venue details</strong>—and excludes attendance histories, personal documents, notes, and personally identifiable information (PII).</li>
+  <li data-i18n="privacy.sharing.retention">Shared timetable data is stored temporarily so recipients can import it, and <strong data-i18n-part="emphasis">automatically expires and is deleted</strong> after a set time.</li>
+  <li data-i18n="privacy.sharing.policy">For more information on how Google handles cloud-hosted data, visit <a data-i18n-part="link" href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</li>
+</ul>
 
 <h3 id="in-app-purchases--subscriptions" data-i18n="privacy.purchases.title">In-App Purchases &amp; Subscriptions</h3>
 

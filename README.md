@@ -160,7 +160,7 @@
 
 **MyCollegeMate** is designed to streamline academic management for college students. By combining AI-powered timetable extraction, real-time Lock Screen & Dynamic Island widgets, and intelligent attendance metrics, MyCollegeMate ensures you never miss a lecture or fall behind on requirements.
 
-> **Note on Data Security:** All core student data (subjects, schedules, and attendance logs) remains 100% private to your local device and your personal iCloud storage. 
+> **Note on Data Security:** All core student data (subjects, schedules, and attendance logs) remains private to your local device and your personal iCloud storage, unless you explicitly choose to share a timetable with other users.
 
 ## 🚀 Key Features
 
@@ -215,7 +215,7 @@
 - **Language & UI:** Swift, SwiftUI, SwiftData
 - **Widget Integration:** WidgetKit, ActivityKit (Live Activities & Dynamic Island)
 - **AI Processing:** Google Gemini API (Ephemeral vision-to-text parsing)
-- **Data Syncing:** Apple CloudKit / iCloud Container
+- **Data Syncing & Sharing:** Apple CloudKit / iCloud Container (private sync) & Firebase (temporary JSON timetable sharing)
 - **Monetization & Ads:** Apple StoreKit (In-App Purchases & Subscriptions), Google Mobile Ads SDK (AdMob)
 - **Analytics:** Firebase Analytics & Crashlytics (Anonymous telemetry)
 
@@ -224,7 +224,14 @@
 Your privacy is paramount. **MyCollegeMate** is built strictly on privacy-by-design principles:
 
 ### Personal App Data
-All core data—including subject lists, timetable schedules, notes, and attendance histories—is stored exclusively on your local device. If iCloud is enabled, data is synchronized via your private Apple iCloud container. **We do not collect, host, or have access to your personal academic records.**
+All core data—including subject lists, timetable schedules, notes, and attendance histories—is stored locally on your device. If iCloud is enabled, data is synchronized via your private Apple iCloud container. **We do not collect or access your personal academic records, notes, or attendance histories.** Timetable data is only uploaded externally in JSON format when you explicitly choose to share a timetable with other users.
+
+### Timetable Sharing
+When you choose to share a timetable with other users:
+- Your timetable schedule is stored in **JSON format** on **Google Firebase** solely to enable sharing and importing between users.
+- The shared JSON data contains only schedule details—such as **subject names, class times, days, and room or venue details**—and excludes attendance histories, personal documents, notes, and personally identifiable information (PII).
+- Shared timetable data is stored temporarily so recipients can import it, and **automatically expires and is deleted** after a set time.
+- For more information on how Google handles cloud-hosted data, visit [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ### In-App Purchases & Subscriptions
 All transactions, subscriptions, and payment processing are managed exclusively by Apple via StoreKit and your Apple ID account:
